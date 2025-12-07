@@ -237,3 +237,4 @@ bulk-file-renamer/
 └── README.md            # This file
 ```
 
+"# rename_all" 
