@@ -238,3 +238,4 @@ bulk-file-renamer/
 ```
 
 "# rename_all" 
+"# rename_all" 
